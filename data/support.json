@@ -1,0 +1,31 @@
+{
+  "title": "SUPPORT",
+  "banner": "banner-shock",
+  "catalogFile": "product-series.json",
+  "faq": [
+    {
+      "question": "How do I choose the right IKOMA shock absorber series for my vehicle?",
+      "answer": "Use the filters to search the provided IKOMA application catalog. For final fitment confirmation, provide your model year, brand, model, chassis code and any existing part number to IKOMA."
+    },
+    {
+      "question": "What is the difference between the PCL Series, PCL X Series, and PCI Series?",
+      "answer": "The supplied product overview identifies PCL as a twin-tube series and PCI as a monotube series. Available specifications differ by application. Please contact IKOMA for confirmed details on PCL X and your vehicle."
+    },
+    {
+      "question": "Can IKOMA shock absorbers be installed directly on vehicles with the original factory setup?",
+      "answer": "Compatibility depends on the exact vehicle and part specification. Confirm fitment with IKOMA and have a qualified professional perform the installation."
+    },
+    {
+      "question": "Does IKOMA provide OEM / ODM customization services?",
+      "answer": "IKOMA supports OEM / ODM inquiries. Contact the team with the application, technical requirements and expected quantity to discuss your project."
+    }
+  ],
+  "downloads": [
+    {
+      "title": "Sample PDF",
+      "description": "Open the supplied demonstration PDF in your browser.",
+      "url": "assets/downloads/ikoma-product-reference.pdf"
+    }
+  ],
+  "warrantyText": "For warranty terms or a product claim, contact IKOMA with your part number and purchase details."
+}

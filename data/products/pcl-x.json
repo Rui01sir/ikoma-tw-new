@@ -1,0 +1,38 @@
+{
+  "id": "pcl-x",
+  "title": "PCL X SERIES",
+  "image": "assets/images/adize-cg4bv.webp",
+  "imageAlt": "PCL X SERIES shock absorber",
+  "category": "SUV / Trucks",
+  "summary": "Ikoma performance shock absorber with twin-tube system",
+  "system": "PCL – X SERIES Twin Tube System",
+  "headline": "IKOMA PERFORMANCE SHOCK ABSORBER WITH TWIN-TUBE SYSTEM",
+  "features": [
+    {
+      "title": "Heavy-Duty Piston Rod",
+      "body": "The X Series features an enlarged piston rod diameter engineered to withstand extreme lateral forces and rough terrain articulation. With hard chrome plating thickness increased by over 50%, this reinforced rod delivers superior bend resistance, surface hardness, and micro-scratch protection under continuous cycling."
+    },
+    {
+      "title": "High-Impact Protective Finishes",
+      "body": "Available in black ED or dual-layer anti-rust color paint, our reinforced coatings shield damper bodies against high-velocity gravel chipping and extreme corrosion. This multi-layer barrier prevents rust migration and preserves structural durability in harsh off-road environments."
+    },
+    {
+      "title": "Reinforced Accessories",
+      "body": "By increasing rubber hardness by 30% and utilizing higher-grade steel for the inner bushings, the mounting eyering achieves exceptional structural durability. This reinforced assembly withstands extreme low temperatures and direct stone impacts, ensuring reliable performance without degradation under extreme operating conditions."
+    },
+    {
+      "title": "Off-Road Dust Sealing",
+      "body": "Engineered for unpaved terrain and harsh environments, this multi-stage sealing system integrates an external wiper ahead of the primary seal. It isolates sand, dust, and fine gravel before particles can penetrate the damper body, prevent piston rod scoring and protect internal components from premature wear."
+    },
+    {
+      "title": "Rough-Road Damper Tuning",
+      "body": "IKOMA calibrates an enhanced damping force profile engineered specifically for unpaved surfaces and broken roads. By optimizing rebound and compression resistance under load, this setup stabilizes chassis movement, controls body roll and pitch, and delivers dependable tire contact and responsive handling across demanding rough surface."
+    }
+  ],
+  "systemImage": "assets/images/7edbdc4c.png",
+  "systemBody": "Engineered specifically for 4x4s and SUVs, the IKOMA PCL X Series combines reinforced twin-tube architecture with direct OEM-fit compatibility. Built to master severe off-road terrain, washboard roads, and heavy payloads, the X Series delivers superior damping stability, efficient heat dissipation, and extended service life—keeping your vehicle planted and protected wherever the road ends.",
+  "download": {
+    "url": "assets/downloads/ikoma-product-reference.pdf"
+  },
+  "contentStatus": "Presentation copy; verify specifications before publication."
+}

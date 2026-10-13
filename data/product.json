@@ -1,0 +1,34 @@
+{
+  "title": "PRODUCT",
+  "banner": "banner-engine",
+  "heading": "IKOMA SELECTION",
+  "products": [
+    {
+      "id": "pcl",
+      "title": "PCL SERIES",
+      "image": "assets/images/pcl-isolated.png",
+      "imageAlt": "PCL SERIES shock absorber",
+      "category": "Passenger Cars / Minivans / SUV",
+      "summary": "IKOMA standard shock absorber with twin-tube system.",
+      "dataFile": "products/pcl.json"
+    },
+    {
+      "id": "pci",
+      "title": "PCI SERIES",
+      "image": "assets/images/pci-isolated.png",
+      "imageAlt": "PCI SERIES shock absorber",
+      "category": "Passenger Cars / Minivans / SUV",
+      "summary": "IKOMA performance shock absorber with monotube system",
+      "dataFile": "products/pci.json"
+    },
+    {
+      "id": "pcl-x",
+      "title": "PCL X SERIES",
+      "image": "assets/images/pcl-x-isolated.png",
+      "imageAlt": "PCL X SERIES shock absorber",
+      "category": "Passenger Cars / Minivans / SUV",
+      "summary": "IKOMA performance shock absorber with twin-tube system",
+      "dataFile": "products/pcl-x.json"
+    }
+  ]
+}

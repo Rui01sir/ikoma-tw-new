@@ -1,0 +1,48 @@
+{
+  "title": "BLOG",
+  "banner": "banner-engine",
+  "heading": "IDEAS FOR THE ROAD.",
+  "intro": "Engineering perspectives, product knowledge and the details behind every drive.",
+  "items": [
+    {
+      "id": "ride-control",
+      "title": "IKOMA PCL series for MacPherson Shock Strut:",
+      "date": "2026-06-24",
+      "category": "ENGINEERING",
+      "image": "assets/images/03_32_16.png",
+      "excerpt": "We strongly recommend if your OEM shock struts are worn out, our IKOMA PCL series is your best solution for replacement.",
+      "readMinutes": 3,
+      "dataFile": "blog/ride-control.json"
+    },
+    {
+      "id": "twin-tube-monotube",
+      "title": "Twin-tube or monotube? Start with your application.",
+      "date": "2026-06-23",
+      "category": "PRODUCT GUIDE",
+      "image": "assets/images/pcl.webp",
+      "excerpt": "Get to know the two product families in the IKOMA range.",
+      "readMinutes": 4,
+      "dataFile": "blog/twin-tube-monotube.json"
+    },
+    {
+      "id": "piston-rod",
+      "title": "Why the smallest details deserve the closest attention",
+      "date": "2026-06-22",
+      "category": "CRAFTSMANSHIP",
+      "image": "assets/images/piston.webp",
+      "excerpt": "Inside the precision work behind a suspension component.",
+      "readMinutes": 3,
+      "dataFile": "blog/piston-rod.json"
+    },
+    {
+      "id": "fitment-checklist",
+      "title": "Your next fitment: a simple inquiry checklist",
+      "date": "2026-06-21",
+      "category": "SUPPORT",
+      "image": "assets/images/car.webp",
+      "excerpt": "Prepare the vehicle details that make a product inquiry easier.",
+      "readMinutes": 4,
+      "dataFile": "blog/fitment-checklist.json"
+    }
+  ]
+}

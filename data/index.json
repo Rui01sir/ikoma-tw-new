@@ -1,0 +1,46 @@
+{
+  "title": "Beyond Limits",
+  "content": "<section class=\"home-hero\"><div class=\"hero-grid\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div><div class=\"wrap hero-copy\"><h1>BEYOND<br>LIMITS</h1><div class=\"hero-sub\" aria-live=\"polite\"><h2>PERFORMANCE</h2><p>Engineered for precision.<br>Built for every road.</p></div></div><a class=\"hero-find\" href=\"support.html#find-fit\">FIND YOUR CAR <span aria-hidden=\"true\">→</span></a><img src=\"assets/images/hero-shock.webp\" width=\"449\" height=\"165\" alt=\"IKOMA black shock absorber on a display stand\" class=\"hero-photo\" loading=\"eager\" decoding=\"async\"><div class=\"hero-dots\" role=\"group\" aria-label=\"Hero slides\"><button type=\"button\" data-slide=\"0\" aria-label=\"Show performance slide\" aria-pressed=\"true\"></button><button type=\"button\" data-slide=\"1\" aria-label=\"Show precision slide\" aria-pressed=\"false\"></button><button type=\"button\" data-slide=\"2\" aria-label=\"Show craftsmanship slide\" aria-pressed=\"false\"></button></div></section>\n<section class=\"home-intro\" data-reveal><div class=\"intro-copy\"><h3 class=\"rule section-title\">PRODUCT</h3><h2>IKOMA<br><span class=\"orange\">Since 1977</span></h2><p>We specialize in precision automotive suspension for global markets, driven by a clear purpose: delivering dependable ride control engineered for the real world.</p><a class=\"text-link\" href=\"product.html\">VIEW MORE <span aria-hidden=\"true\">→</span></a></div><div class=\"product-art home-product-art\"><img src=\"assets/images/pcl-isolated.png\" width=\"449\" height=\"222\" alt=\"PCL shock absorber\" loading=\"lazy\"></div></section>\n<section class=\"stats\" aria-label=\"IKOMA at a glance\" data-reveal><div class=\"stat\"><strong aria-label=\"48+\"><span data-count=\"48\" aria-hidden=\"true\">48</span><span aria-hidden=\"true\">+</span></strong><p>Years<br>Experience</p></div><div class=\"stat\"><strong aria-label=\"300+\"><span data-count=\"300\" aria-hidden=\"true\">300</span><span aria-hidden=\"true\">+</span></strong><p>Vehicle<br>Applications</p></div><div class=\"stat\"><strong aria-label=\"50+\"><span data-count=\"50\" aria-hidden=\"true\">50</span><span aria-hidden=\"true\">+</span></strong><p>Countries</p></div><div class=\"stat\"><strong aria-label=\"100%\"><span data-count=\"100\" aria-hidden=\"true\">100</span><span aria-hidden=\"true\">%</span></strong><p>Quality<br>Inspection</p></div></section><section class=\"technology-preview\" data-reveal><div class=\"technology-photo\"><img src=\"assets/images/factory.webp\" width=\"443\" height=\"333\" alt=\"IKOMA factory exterior\" class=\"\" loading=\"lazy\" decoding=\"async\"><h2>TECHNOLOGY</h2></div><div class=\"tech-links\"><a href=\"technology.html#process-1\"><span>Raw Material Integrity &amp; Standardized Execution</span><span class=\"plus\" aria-hidden=\"true\">+</span></a><a href=\"technology.html#process-2\"><span>Piston Rod Precision</span><span class=\"plus\" aria-hidden=\"true\">+</span></a><a href=\"technology.html#process-3\"><span>Accessories &amp; Components</span><span class=\"plus\" aria-hidden=\"true\">+</span></a><a href=\"technology.html#process-4\"><span>Assembly Control, Damper Oil &amp; 100% Inspection</span><span class=\"plus\" aria-hidden=\"true\">+</span></a></div></section><div class=\"ticker\" aria-hidden=\"true\"><span>IKOMA SHOCK ABSORBER / SINCE 1977 / IKOMA SHOCK ABSORBER / SINCE 1977 / IKOMA SHOCK ABSORBER</span></div><section class=\"home-products\" data-reveal><div><h2 class=\"rule section-title\">PRODUCT</h2><p>Built for Every Driving Style</p></div><div class=\"product-tiles\"><a class=\"product-tile\" href=\"product-detail.html\"><img src=\"assets/images/workshop.webp\" width=\"166\" height=\"123\" alt=\"Shock absorber in a workshop\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"tile-caption\"><strong>01</strong><h3>PCL SERIES</h3><p>Passenger Cars / SUV / Minivans</p></div></a><a class=\"product-tile\" href=\"product.html#pci\"><img src=\"assets/images/car.webp\" width=\"165\" height=\"123\" alt=\"Performance car\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"tile-caption\"><strong>02</strong><h3>PCI SERIES</h3><p>SUV / Trucks</p></div></a><a class=\"product-tile\" href=\"product.html#pcl-x\"><img src=\"assets/images/hero-shock.webp\" width=\"449\" height=\"165\" alt=\"IKOMA shock absorber\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"tile-caption\"><strong>03</strong><h3>PCL X SERIES</h3><p>Passenger Cars / SUV / Trucks</p></div></a></div></section><section class=\"home-news wrap\" data-reveal><h2 class=\"rule section-title\">NEWS</h2><div class=\"home-news-grid\"><a class=\"feature-news\" href=\"news-detail.html\"><img src=\"assets/images/workshop.webp\" width=\"166\" height=\"123\" alt=\"Shock absorber engineering\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"news-copy\"><time datetime=\"2026-06-25\">2026/06/25</time><h3>IKOMA Elevates Manufacturing Precision with Advanced Robotic Automation and CNC Machining</h3><p>Engineered for driving enthusiasts, the upgraded PCL Series features …</p><span class=\"text-link\">VIEW MORE <span aria-hidden=\"true\">→</span></span></div></a><div class=\"compact-news\"><a href=\"news-detail-manufacturing.html\"><img src=\"assets/images/workshop.webp\" width=\"166\" height=\"123\" alt=\"Fast, Efficient, and Reliable Manufacturing\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"news-copy\"><time datetime=\"2026-06-25\">2026/06/25</time><h3>Fast, Efficient, and Reliable Manufacturing</h3><p>At IKOMA, delivering world-class suspension solutions begins with discipline…</p><span class=\"text-link\">VIEW MORE <span aria-hidden=\"true\">→</span></span></div></a><a href=\"news-detail-innovation.html\"><img src=\"assets/images/workshop.webp\" width=\"166\" height=\"123\" alt=\"Experience IKOMA’s Innovation\" class=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"news-copy\"><time datetime=\"2026-06-25\">2026/06/25</time><h3>Experience IKOMA’s Innovation</h3><p>Explore the ideas, manufacturing expertise and attention to quality behind I…</p><span class=\"text-link\">VIEW MORE <span aria-hidden=\"true\">→</span></span></div></a></div></div></section><section class=\"cta \" data-reveal><div class=\"ribbon\" aria-hidden=\"true\">SINCE 1977 / IKOMA SHOCK ABSORBER</div><div class=\"wrap\"><p class=\"eyebrow\">DEALER SUPPORT</p><h2>READY FOR YOUR<br>NEXT FITMENT.</h2><div class=\"cta-bottom\"><p>Find the right IKOMA series by vehicle class,<br>road use and performance target.</p><a class=\"button\" href=\"contact.html\">CONTACT <span aria-hidden=\"true\">→</span></a></div></div></section>",
+  "slideInterval": 4000,
+  "slides": [
+    {
+      "title": [
+        "BEYOND",
+        "LIMITS"
+      ],
+      "label": "PERFORMANCE",
+      "copy": [
+        "Engineered for precision.",
+        "Built for every road."
+      ],
+      "image": "assets/images/hero-shock.webp",
+      "alt": "IKOMA black shock absorber on a stand"
+    },
+    {
+      "title": [
+        "PRECISION",
+        "IN MOTION"
+      ],
+      "label": "CONFIDENCE",
+      "copy": [
+        "Control in every component.",
+        "Confidence in every corner."
+      ],
+      "image": "assets/images/spring.webp",
+      "alt": "Red suspension spring close-up"
+    },
+    {
+      "title": [
+        "BUILT TO",
+        "GO FURTHER"
+      ],
+      "label": "CRAFTSMANSHIP",
+      "copy": [
+        "A commitment to quality.",
+        "Since 1977."
+      ],
+      "image": "assets/images/factory.webp",
+      "alt": "IKOMA manufacturing facility"
+    }
+  ]
+}

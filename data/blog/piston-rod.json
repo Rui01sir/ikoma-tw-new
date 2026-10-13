@@ -1,0 +1,25 @@
+{
+  "id": "piston-rod",
+  "title": "Why the smallest details deserve the closest attention",
+  "date": "2026-06-22",
+  "category": "CRAFTSMANSHIP",
+  "image": "assets/images/8956445.jpg",
+  "excerpt": "Inside the precision work behind a suspension component.",
+  "readMinutes": 3,
+  "sections": [
+    {
+      "title": "The piston rod",
+      "body": "The piston rod moves through the sealing system throughout the operation of a shock absorber. Surface quality and dimensional consistency are part of the manufacturing process."
+    },
+    {
+      "title": "From machining to inspection",
+      "body": "Material preparation, machining and surface treatment form a sequence. Each stage contributes to the finished component."
+    },
+    {
+      "title": "Explore our process",
+      "body": "See the Technology page for the four manufacturing areas introduced in the IKOMA design overview."
+    }
+  ],
+  "contentStatus": "Demonstration editorial content.",
+  "nextId": "fitment-checklist"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "pci",
+  "title": "PCI SERIES",
+  "image": "assets/images/afqcz-bmk2d.webp",
+  "imageAlt": "PCI SERIES shock absorber",
+  "category": "Passenger Cars / SUV / Trucks",
+  "summary": "IKOMA performance shock absorber with monotube system",
+  "system": "PCI SERIES Monotube System",
+  "headline": "IKOMA PERFORMANCE SHOCK ABSORBER WITH MONOTUBE SYSTEM",
+  "features": [
+    {
+      "title": "Multi-Configuration Piston & Rod",
+      "body": "The IKOMA PCI Series utilizes three dedicated piston and rod configurations. Rather than applying a generic setup, each internal architecture is engineered to match target vehicle weights and suspension geometries, delivering optimized damping response, load stability, and ride control across diverse SUV and light truck platforms."
+    },
+    {
+      "title": "High-Rigidity Monotube Valving",
+      "body": "This series utilizes high-rigidity valving engineered to prevent high-performance damping force from dropping during demanding driving cycles. In addition, the valves are manufactured from specialized materials that remain flexible during extreme high-speed travel."
+    },
+    {
+      "title": "Vehicle-Specific Damping Setup",
+      "body": "Maximizing the inherent advantages of monotube construction, the PCI Series significantly elevates vehicle driving control. IKOMA engineers custom damping setups tailored to each individual vehicle model, optimizing chassis balance, cornering stability, and steering responsiveness."
+    },
+    {
+      "title": "Advanced Sealing",
+      "body": "Multi-stage protection engineered to effectively block fine dust, sand, and road debris from entering the damper, preventing shaft wear and extending component life."
+    }
+  ],
+  "systemImage": "assets/images/4a527da9.png",
+  "systemBody": "Engineered with high-pressure gas monotube architecture, the IKOMA PCI Series delivers instantaneous damping response and superior thermal stability. Designed for SUVs and 4x4 platforms navigating city streets and light off-road trails, the PCI Series balances low-speed ride comfort with high-speed chassis composure—giving you total driving confidence without sacrificing long-term durability.",
+  "download": {
+    "url": "assets/downloads/ikoma-product-reference.pdf"
+  },
+  "contentStatus": "Presentation copy; verify specifications before publication."
+}

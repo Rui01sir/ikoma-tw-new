@@ -1,0 +1,42 @@
+{
+  "title": "NEWS",
+  "banner": "banner-shock",
+  "items": [
+    {
+      "id": "precision",
+      "title": "IKOMA Elevates Manufacturing Precision with Advanced Robotic Automation and CNC Machining",
+      "date": "2026-06-25",
+      "image": "assets/images/afvlu-17oek.webp",
+      "excerpt": "Engineered for driving enthusiasts, the upgraded PCL Series features a focus on precision, consistency and confident ride control.",
+      "category": "COMPANY NEWS",
+      "dataFile": "news/precision.json"
+    },
+    {
+      "id": "manufacturing",
+      "title": "Fast, Efficient, and Reliable Manufacturing",
+      "date": "2026-06-25",
+      "image": "assets/images/building.webp",
+      "excerpt": "At IKOMA, delivering world-class suspension solutions begins with disciplined processes and attention to every component.",
+      "category": "COMPANY NEWS",
+      "dataFile": "news/manufacturing.json"
+    },
+    {
+      "id": "innovation",
+      "title": "Experience IKOMA’s Innovation",
+      "date": "2026-06-25",
+      "image": "assets/images/T-90992085.jpg",
+      "excerpt": "What an incredible four days from Apr.14~17 at TAIPEI AMPA 2026!",
+      "category": "COMPANY NEWS",
+      "dataFile": "news/innovation.json"
+    },
+    {
+      "id": "ampa",
+      "title": "Experience IKOMA's Innovation at the 2025 AMPA and AutoTronics Taipei",
+      "date": "2025-04-17",
+      "image": "assets/images/2025AP_4_zh-TW_0415_01.png",
+      "excerpt": "Here is the translation: IKOMA Shock Absorber Company is excited to participate in the 2025 Taipei International Auto Parts & Accessories Show and AutoTronics Taipei, ",
+      "category": "COMPANY NEWS",
+      "dataFile": "news/ampa.json"
+    }
+  ]
+}

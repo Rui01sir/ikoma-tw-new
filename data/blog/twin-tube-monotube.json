@@ -1,0 +1,25 @@
+{
+  "id": "twin-tube-monotube",
+  "title": "Twin-tube or monotube? Start with your application.",
+  "date": "2026-06-23",
+  "category": "PRODUCT GUIDE",
+  "image": "assets/images/18207328.jpg",
+  "excerpt": "Get to know the two product families in the IKOMA range.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "title": "Two product families",
+      "body": "The supplied IKOMA overview identifies the PCL Series as a twin-tube product and the PCI Series as a monotube product."
+    },
+    {
+      "title": "Fitment comes first",
+      "body": "Construction alone does not determine suitability. Always check dimensions, mounting points and the exact vehicle application."
+    },
+    {
+      "title": "Ask the right questions",
+      "body": "Share your model year, chassis code and existing part number with the IKOMA team to narrow down the options."
+    }
+  ],
+  "contentStatus": "Demonstration editorial content.",
+  "nextId": "piston-rod"
+}

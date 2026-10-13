@@ -1,0 +1,41 @@
+{
+  "id": "pcl",
+  "title": "PCL SERIES",
+  "image": "assets/images/a1dov-2en0z.webp",
+  "imageAlt": "PCL SERIES shock absorber",
+  "category": "Passenger Cars / SUV / Minivans",
+  "summary": "IKOMA standard shock absorber with twin-tube system.",
+  "system": "PCL SERIES Twin-Tube System",
+  "headline": "IKOMA STANDARD SHOCK ABSORBER WITH TWIN-TUBE SYSTEM.",
+  "features": [
+    {
+      "title": "Core Component",
+      "body": "As the primary internal component of a shock absorber, IKOMA piston rods are manufactured in-house. We maintain direct control over every stage—including heat treatment, precision grinding, and hard chrome plating. This internal standard ensures optimal surface hardness and finish, directly extending seal life and preventing fluid leakage under continuous cycling."
+    },
+    {
+      "title": "ED Coating & Anti-Rust Finishes",
+      "body": "We provide optional black ED coating or dual-layer anti-rust paint finishes. Engineered to shield damper bodies against moisture, road salts, and harsh weather conditions, these surface treatments prevent rust formation and maintain long-term component durability."
+    },
+    {
+      "title": "Robotic Precision Welding",
+      "body": "Utilizing dedicated fixtures and automated robotic welding, our weld quality meets OE standards. At IKOMA, we focus not only on dependable joint strength, but also on the clean visual craftsmanship and uniform bead consistency of every finished weld."
+    },
+    {
+      "title": "Advanced Sealing System",
+      "body": "Our unique multi-lip, double-sealed design significantly reduces the risk of oil leakage. Preventing fluid loss is critical. Any leakage directly degrades damping performance and compromises vehicle safety. This sealing system maintains consistent internal pressure and reliable operation over long-term cycling."
+    },
+    {
+      "title": "Precision Damper Tuning",
+      "body": "IKOMA calibrates damping settings based on customer requirements and specific operating environments. For rough terrain or severe cold conditions, we utilize specialized internal hardware, including two-way bearings and dedicated base valves. Backed by 100% inspection across 5-level damping force dyno testing, IKOMA is the ideal choice for your shock absorber replacement."
+    }
+  ],
+  "systemImage": "assets/images/6030680c.png",
+  "systemBody": "The PCL Series is engineered for passenger sedans and SUVs requiring reliable, direct-fit suspension restoration. Built to match or exceed factory damping characteristics, the PCL Series restores original vehicle stability, body control, and road comfort without chassis modification.",
+  "systemBody1": "• Direct OE Fitment: Engineered around OE-spec MacPherson strut and shock geometry for seamless integration with original mounting hardware and springs.",
+  "systemBody2": "• Consistent Multi-Velocity Damping: Every unit is dyno-tested to ensure uniform damping forces and long-term cycling stability.",
+  "systemBody3": "• Optimized Ride Balance: Calibrated to restore factory ride comfort while maintaining responsive steering feedback and tire-to-road contact.",
+  "download": {
+    "url": "assets/downloads/ikoma-product-reference.pdf"
+  },
+  "contentStatus": "Presentation copy; verify specifications before publication."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "fitment-checklist",
+  "title": "Your next fitment: a simple inquiry checklist",
+  "date": "2026-06-21",
+  "category": "SUPPORT",
+  "image": "assets/images/9112793.jpg",
+  "excerpt": "Prepare the vehicle details that make a product inquiry easier.",
+  "readMinutes": 4,
+  "sections": [
+    {
+      "title": "Know your vehicle",
+      "body": "Gather the brand, model, model year and chassis code. Different variants can use different suspension components."
+    },
+    {
+      "title": "Identify the existing part",
+      "body": "A part number and clear photographs of the existing component can help an experienced supplier identify the application."
+    },
+    {
+      "title": "Confirm before installing",
+      "body": "Use the support page to explore the demonstration catalog, then contact IKOMA for confirmation of real compatibility and specifications."
+    }
+  ],
+  "contentStatus": "Demonstration editorial content.",
+  "nextId": "ride-control"
+}

@@ -1,0 +1,29 @@
+# IKOMA
+
+> We specialize in precision automotive suspension for global markets, delivering dependable ride control engineered for the real world.
+
+## Core pages
+- About: https://www.ikoma-tw.com/about.html
+- Technology: https://www.ikoma-tw.com/technology.html
+- Products: https://www.ikoma-tw.com/product.html
+- News: https://www.ikoma-tw.com/news.html
+- Blog: https://www.ikoma-tw.com/blog.html
+- Support: https://www.ikoma-tw.com/support.html
+- Contact: https://www.ikoma-tw.com/contact.html
+
+## Product detail
+- PCI SERIES: https://www.ikoma-tw.com/product-detail.html?id=pci
+- PCL X SERIES: https://www.ikoma-tw.com/product-detail.html?id=pcl-x
+- PCL SERIES: https://www.ikoma-tw.com/product-detail.html?id=pcl
+
+## News
+- 2026-06-25 — Fast, Efficient, and Reliable Manufacturing: https://www.ikoma-tw.com/news-detail.html?id=manufacturing
+- 2026-04-20 — Experience IKOMA’s Innovation: https://www.ikoma-tw.com/news-detail.html?id=innovation
+- 2025-05-25 — IKOMA Elevates Manufacturing Precision with Advanced Robotic Automation and CNC Machining: https://www.ikoma-tw.com/news-detail.html?id=precision
+- 2025-04-17 — Experience IKOMA's Innovation at the 2025 AMPA and AutoTronics Taipei: https://www.ikoma-tw.com/news-detail.html?id=ampa
+
+## Blog
+- 2026-06-24 — IKOMA PCL series for MacPherson Shock Strut: https://www.ikoma-tw.com/blog-detail.html?id=ride-control
+- 2026-06-23 — Twin-tube or monotube? Start with your application.: https://www.ikoma-tw.com/blog-detail.html?id=twin-tube-monotube
+- 2026-06-22 — Why the smallest details deserve the closest attention: https://www.ikoma-tw.com/blog-detail.html?id=piston-rod
+- 2026-06-21 — Your next fitment: a simple inquiry checklist: https://www.ikoma-tw.com/blog-detail.html?id=fitment-checklist
