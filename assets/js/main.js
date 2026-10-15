@@ -161,7 +161,7 @@
     main.innerHTML =
       banner(
         kind.toUpperCase(),
-        kind === "news" ? "S__458785-1" : "30E8D1E5",
+        kind === "news" ? "wadagdg" : "30E8D1E5",
         false,
       ) +
       crumb(n.title, { label: kind.toUpperCase(), url: `${kind}.html` }) +
