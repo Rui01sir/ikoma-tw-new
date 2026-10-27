@@ -3697,6 +3697,7 @@ details>p {
 }
 
 .copyright {
+  display: flex;
   width: 87.5%;
   max-width: var(--max);
   margin: 56px auto 0;
@@ -3706,6 +3707,8 @@ details>p {
   color: rgba(37, 36, 36, 0.48);
   position: relative;
   z-index: 1;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Floating back-to-top control, shared by every page through the site footer. */
@@ -4774,7 +4777,7 @@ body[data-page="blog-detail"] .breadcrumb span[aria-current="page"] {
 
 /* Reopen privacy preferences from any footer. */
 .site-footer .cookie-settings {
-  display: block;
+  display: none;
   margin: 12px auto 0;
   padding: 5px 9px;
   background: transparent;
