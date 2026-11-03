@@ -3716,7 +3716,7 @@ details>p {
   position: fixed;
   z-index: 80;
   right: clamp(18px, 3vw, 44px);
-  bottom: clamp(18px, 3vw, 38px);
+  bottom: clamp(90px, 5vw, 90px);
   top: auto;
   width: 48px;
   height: 48px;
